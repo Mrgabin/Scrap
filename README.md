@@ -23,7 +23,6 @@ Les navigateurs web modernes (Google Chrome, Apple Safari, Mozilla Firefox) appl
 * **Pourquoi ?** : En cliquant directement dans cet espace (le cadre de l'iframe YouTube), vous donnez l'autorisation légale au navigateur web de décoder et diffuser le flux sonore. Dès que cette action est faite une fois au début de votre session, toutes les musiques suivantes se lanceront automatiquement au simple clic sur Play !
 
 <div align="center">
-  <img src="https://images.unsplash.com/photo-1614149162883-504ce4d13909?w=800&auto=format&fit=crop&q=80" alt="Browser Interactivity Policy" width="70%" style="border-radius: 12px; border: 1px solid #333; margin: 15px 0;" />
   <p><i>Légende : Une simple interaction sur le bloc vidéo débloque la lecture continue de tout le catalogue.</i></p>
 </div>
 

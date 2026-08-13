@@ -29,7 +29,7 @@ Les navigateurs web modernes (Google Chrome, Apple Safari, Mozilla Firefox) appl
 ### 🛡️ 2. L'environnement d'Aperçu (Iframe Sandbox)
 Si vous utilisez BeatStream à l'intérieur de l'aperçu d'un éditeur ou d'une iframe (comme l'aperçu par défaut d'AI Studio), certaines permissions globales ou fonctionnalités clavier (touches multimédias) peuvent être restreintes par la sécurité du navigateur. 
 * 👉 **Pour une immersion totale et un confort d'écoute parfait, nous vous conseillons d'ouvrir l'application dans un nouvel onglet autonome de votre navigateur.**
-
+<img src="https://i.pinimg.com/736x/57/e7/e0/57e7e02e2bd4cd426be48f716914eed9.jpg" alt=" Photo de l'APP" />
 ---
 
 ## 📸 Aperçu de l'Interface & Ambiances Cosmiques

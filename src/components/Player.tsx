@@ -163,7 +163,7 @@ export default function Player({
           {currentTrack ? (
             <>
               <div className="w-14 h-14 bg-[#282828] rounded overflow-hidden shadow-lg shrink-0 border border-[#1f1f1f]">
-                <img referrerPolicy="no-referrer" src={currentTrack.thumbnail} alt={currentTrack.title} className="w-full h-full object-cover" />
+                <img referrerPolicy="no-referrer" src={currentTrack.thumbnail} onError={(e) => { e.currentTarget.src = "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=300&auto=format&fit=crop"; }} alt={currentTrack.title} className="w-full h-full object-cover" />
               </div>
               <div className="overflow-hidden">
                 <div className="flex items-center gap-1.5">
@@ -593,7 +593,7 @@ export default function Player({
             {currentTrack && (
               <div className="bg-gradient-to-r from-[#112a1c] to-[#0c1813] border border-[#1DB954]/20 rounded-xl p-3 flex items-center gap-3">
                 <div className="w-10 h-10 rounded-lg overflow-hidden shrink-0 border border-white/10">
-                  <img src={currentTrack.thumbnail} alt="" className="w-full h-full object-cover" />
+                  <img src={currentTrack.thumbnail} onError={(e) => { e.currentTarget.src = "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=300&auto=format&fit=crop"; }} alt="" className="w-full h-full object-cover" />
                 </div>
                 <div className="flex-1 overflow-hidden">
                   <div className="flex items-center gap-1.5">

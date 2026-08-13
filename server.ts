@@ -68,7 +68,7 @@ const FALLBACK_TRACKS = [
   { id: "tvTRZJ-4EyI", title: "God's Plan", artist: "Drake", duration: "3:18", durationSec: 198, thumbnail: "https://img.youtube.com/vi/tvTRZJ-4EyI/hqdefault.jpg" },
 
   // Lo-Fi & Chill
-  { id: "jfKfPfyJRdk", title: "Lofi Hip Hop Radio - Beats to Relax/Study to", artist: "Lofi Girl", duration: "4:00", durationSec: 240, thumbnail: "https://img.youtube.com/vi/jfKfPfyJRdk/hqdefault.jpg" },
+  { id: "5qap5aO4i9A", title: "Lofi Hip Hop Radio - Beats to Relax/Study to", artist: "Lofi Girl", duration: "4:00", durationSec: 240, thumbnail: "https://images.unsplash.com/photo-1518609878373-06d740f60d8b?w=300&auto=format&fit=crop" },
   { id: "5yx6Gygb9W4", title: "Chill Lofi Beats", artist: "Keep Calm", duration: "3:30", durationSec: 210, thumbnail: "https://img.youtube.com/vi/5yx6Gygb9W4/hqdefault.jpg" },
   { id: "tNkZsMC7hWY", title: "Sweet Dreams (Lofi)", artist: "Dreamscape", duration: "2:50", durationSec: 170, thumbnail: "https://img.youtube.com/vi/tNkZsMC7hWY/hqdefault.jpg" },
   { id: "A3yCcXgbKrM", title: "Rainy Night in Tokyo", artist: "Lofi Sleep", duration: "3:12", durationSec: 192, thumbnail: "https://img.youtube.com/vi/A3yCcXgbKrM/hqdefault.jpg" }

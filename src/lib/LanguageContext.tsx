@@ -240,8 +240,8 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
       setLanguageState(storedLang);
     } else {
       // 2. Auto-detect from browser
-      const browserLang = navigator.language || "";
-      if (browserLang.toLowerCase().startsWith("fr")) {
+      const browserLang = (typeof navigator !== "undefined" && navigator?.language) ? String(navigator.language) : "";
+      if (browserLang && browserLang.toLowerCase().startsWith("fr")) {
         setLanguageState("fr");
       } else {
         setLanguageState("en");
@@ -252,8 +252,8 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
       setCountryState(storedCountry);
     } else {
       // Default to FR for French browser, otherwise US
-      const browserLang = navigator.language || "";
-      if (browserLang.toLowerCase().startsWith("fr")) {
+      const browserLang = (typeof navigator !== "undefined" && navigator?.language) ? String(navigator.language) : "";
+      if (browserLang && browserLang.toLowerCase().startsWith("fr")) {
         setCountryState("FR");
       } else {
         setCountryState("US");

@@ -45,12 +45,13 @@ export default function PlaylistCover({
 
   // If we have at least 4 tracks with thumbnails, show a gorgeous 2x2 grid of album covers
   if (tracks.length >= 4) {
+    const fallbackImg = "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=300&auto=format&fit=crop";
     return (
       <div className={`${selectedSizeClass} grid grid-cols-2 grid-rows-2 gap-[2px] bg-neutral-900 shadow-xl overflow-hidden shrink-0 relative group border border-white/10 ${className}`}>
-        <img referrerPolicy="no-referrer" src={tracks[0].thumbnail} alt="" className="w-full h-full object-cover select-none" />
-        <img referrerPolicy="no-referrer" src={tracks[1].thumbnail} alt="" className="w-full h-full object-cover select-none" />
-        <img referrerPolicy="no-referrer" src={tracks[2].thumbnail} alt="" className="w-full h-full object-cover select-none" />
-        <img referrerPolicy="no-referrer" src={tracks[3].thumbnail} alt="" className="w-full h-full object-cover select-none" />
+        <img referrerPolicy="no-referrer" src={tracks[0].thumbnail} onError={(e) => { e.currentTarget.src = fallbackImg; }} alt="" className="w-full h-full object-cover select-none" />
+        <img referrerPolicy="no-referrer" src={tracks[1].thumbnail} onError={(e) => { e.currentTarget.src = fallbackImg; }} alt="" className="w-full h-full object-cover select-none" />
+        <img referrerPolicy="no-referrer" src={tracks[2].thumbnail} onError={(e) => { e.currentTarget.src = fallbackImg; }} alt="" className="w-full h-full object-cover select-none" />
+        <img referrerPolicy="no-referrer" src={tracks[3].thumbnail} onError={(e) => { e.currentTarget.src = fallbackImg; }} alt="" className="w-full h-full object-cover select-none" />
         <div className="absolute inset-0 bg-black/15 group-hover:bg-black/0 transition-colors duration-300" />
       </div>
     );
@@ -58,9 +59,10 @@ export default function PlaylistCover({
 
   // If we have 1-3 tracks, show the first track thumbnail with a nice styling, or fallback
   if (tracks.length > 0 && tracks[0].thumbnail) {
+    const fallbackImg = "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=300&auto=format&fit=crop";
     return (
       <div className={`${selectedSizeClass} relative bg-neutral-900 shadow-xl overflow-hidden shrink-0 group border border-white/10 ${className}`}>
-        <img referrerPolicy="no-referrer" src={tracks[0].thumbnail} alt="" className="w-full h-full object-cover select-none" />
+        <img referrerPolicy="no-referrer" src={tracks[0].thumbnail} onError={(e) => { e.currentTarget.src = fallbackImg; }} alt="" className="w-full h-full object-cover select-none" />
         <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
         <div className="absolute inset-0 bg-black/15 group-hover:bg-black/0 transition-colors duration-300" />
         <div className="absolute bottom-2 left-2 bg-black/40 backdrop-blur-sm p-1.5 rounded-full border border-white/5">

@@ -67,7 +67,7 @@ export default function YoutubePlayerBridge({
 
   // Robust initialization of YouTube IFrame Player API
   useEffect(() => {
-    if (!currentTrack || !currentTrack.id || typeof currentTrack.id !== "string" || !currentTrack.id.startsWith("resolve:")) return;
+    if (!currentTrack || !currentTrack.id || typeof currentTrack.id !== "string" || currentTrack.id.startsWith("resolve:")) return;
 
     if (playerRef.current) return; // Already initialized
 
@@ -167,7 +167,7 @@ export default function YoutubePlayerBridge({
           iv_load_policy: 3,
           enablejsapi: 1,
           playsinline: 1,
-          origin: window.location.origin
+          origin: (typeof window !== "undefined" && window.location.origin && window.location.origin !== "null") ? window.location.origin : undefined
         },
         events: {
           onReady: (event: any) => {

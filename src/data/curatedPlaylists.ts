@@ -125,7 +125,7 @@ export const CURATED_PLAYLISTS: Playlist[] = [
         artist: "Stromae",
         duration: "3:52",
         durationSec: 232,
-        thumbnail: "https://img.youtube.com/vi/oiKj0Hp8K3Y/hqdefault.jpg"
+        thumbnail: "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=300&auto=format&fit=crop"
       },
       {
         id: "XU6tPIuxXEs",
@@ -224,12 +224,12 @@ export const CURATED_PLAYLISTS: Playlist[] = [
     coverColor: "#115e59", // Teal
     tracks: [
       {
-        id: "jfKfPfyJRdk",
+        id: "5qap5aO4i9A",
         title: "Lofi Hip Hop Radio - Beats to Relax/Study to",
         artist: "Lofi Girl",
         duration: "4:00",
         durationSec: 240,
-        thumbnail: "https://img.youtube.com/vi/jfKfPfyJRdk/hqdefault.jpg"
+        thumbnail: "https://images.unsplash.com/photo-1518609878373-06d740f60d8b?w=300&auto=format&fit=crop"
       },
       {
         id: "5yx6Gygb9W4",

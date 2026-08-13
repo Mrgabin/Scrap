@@ -195,15 +195,18 @@ export function getPhoneticKey(str: string): string {
 }
 
 export function phoneticMatch(s1: string, s2: string): boolean {
-  const k1 = getPhoneticKey(s1);
-  const k2 = getPhoneticKey(s2);
-  return k1.includes(k2) || k2.includes(k1);
+  if (!s1 || !s2) return false;
+  const k1 = getPhoneticKey(s1 || "");
+  const k2 = getPhoneticKey(s2 || "");
+  return Boolean(k1 && k2 && (k1.includes(k2) || k2.includes(k1)));
 }
 
 export function wordPrefixMatch(text: string, query: string): boolean {
-  const words = text.toLowerCase().split(/[\s\-_',.]+/);
-  const q = query.toLowerCase().trim();
-  return words.some(w => w.startsWith(q));
+  if (!text || !query) return false;
+  const words = (text || "").toLowerCase().split(/[\s\-_',.]+/);
+  const q = (query || "").toLowerCase().trim();
+  if (!q) return false;
+  return words.some(w => Boolean(w && typeof w === "string" && w.startsWith(q)));
 }
 
 // Phase 4: Feedback Click Logs Storage
